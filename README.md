@@ -1,6 +1,6 @@
 # iMac 5K Monitor Controls
 
-A Mac menu bar app for a 5K iMac converted into an external monitor with a StoneTaskin R8120 board. It controls the screen over the video cable, with no extra hardware.
+A Mac menu bar app for a 5K iMac converted into an external monitor with a StoneTaskin R1820 V1.0 board. It controls the screen over the video cable, with no extra hardware.
 
 <p>
   <img src="docs/panel-dark.png" width="300" alt="The panel in dark mode">
@@ -28,7 +28,7 @@ The app has no Dock icon. Look for the display icon in the menu bar.
 
 ## Will it work with my board?
 
-It has been tested on one setup: a StoneTaskin R8120 board that macOS lists as `iMacPro5K`, on an M4 Max with macOS 27.
+It has been tested on one setup: a StoneTaskin R1820 V1.0 board that macOS lists as `iMacPro5K`, on an M4 Max with macOS 27.
 
 The app finds the monitor by its manufacturer code, `SGT` (bytes `4C F4`). A board with another code shows "Monitor not found". If yours supports DDC/CI, you can try changing the code in `Sources/DDC/Monitor.swift` and `Sources/App/ScreenColor.swift`.
 
